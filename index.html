@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>for you ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Cormorant+Garamond:wght@600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    height:100vh;
+    overflow:hidden;
+    background:#f5e6d3;
+    font-family:'Poppins',sans-serif;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* CARD */
+
+.card{
+    width:90%;
+    max-width:650px;
+    padding:50px;
+    border-radius:30px;
+    text-align:center;
+    background:rgba(255,255,255,0.4);
+    border:1px solid rgba(120,90,60,0.2);
+    box-shadow:0 10px 40px rgba(0,0,0,0.1);
+    z-index:2;
+}
+
+.small{
+    font-size:12px;
+    letter-spacing:4px;
+    opacity:0.6;
+    margin-bottom:15px;
+}
+
+h1{
+    font-family:'Cormorant+Garamond',serif;
+    font-size:70px;
+    margin-bottom:25px;
+}
+
+.text{
+    font-size:18px;
+    opacity:0.85;
+}
+
+button{
+    margin-top:35px;
+    padding:15px 35px;
+    border:none;
+    border-radius:999px;
+    background:#b08968;
+    color:white;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+/* FULL SCREEN IMAGE POPUP */
+
+.popup{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100vw;
+    height:100vh;
+    display:none;
+    z-index:999;
+}
+
+.popup img{
+    width:100vw;
+    height:100vh;
+    object-fit:cover; /* THIS makes it fully fill screen */
+}
+
+/* CLOSE BUTTON */
+
+.close{
+    position:absolute;
+    top:20px;
+    right:20px;
+    z-index:1000;
+    background:white;
+    color:black;
+    border:none;
+    padding:10px 15px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    <div class="small">something i never said</div>
+
+    <h1>for you</h1>
+
+    <div class="text">
+        i like you a little too much
+    </div>
+
+    <button onclick="openPopup()">press here ♡</button>
+
+</div>
+
+<!-- FULLSCREEN IMAGE -->
+
+<div class="popup" id="popup">
+
+    <img src="https://i.pinimg.com/736x/dc/a7/94/dca79496e13e968490bdc32befa4e4e0.jpg">
+
+    <button class="close" onclick="closePopup()">close</button>
+
+</div>
+
+<script>
+
+function openPopup(){
+    document.getElementById("popup").style.display = "block";
+}
+
+function closePopup(){
+    document.getElementById("popup").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
